@@ -1,0 +1,69 @@
+{
+  "site": {
+    "name": "أكاديمية يوسف",
+    "logoText": "ي.ع",
+    "tagline": "شرح إنجليزي مبسّط",
+    "heroTitle": "الإنجليزي أسهل مما تتخيل.",
+    "heroText": "فيديوهات شرح كاملة أقدر أتابعها وقت ما أحب، من أي موبايل، وأكمل من المكان اللي وقفت فيه.",
+    "photo": "https://moqdp63vy6pwelq6.public.blob.vercel-storage.com/img-1798476197866-9UTaoWzuwNFmeED3MFixyLn5u9nMi2.jpg",
+    "aboutTitle": "أنا مين",
+    "aboutText": "مدرّس لغة إنجليزية. بشرح القواعد والقراءة بطريقة مبسّطة، وبحب الطالب يفهم الفكرة مش يحفظها.",
+    "videosTitle": "الفيديوهات",
+    "videosText": "كل الشروحات والمراجعات في مكان واحد.",
+    "emptyText": "المدرس لسه بيضيف الفيديوهات. ارجع تاني قريب.",
+    "footerText": "أكاديمية يوسف — كل الحقوق محفوظة.",
+    "colors": {
+      "bg": "#FDF2DF",
+      "ink": "#241E52",
+      "accent": "#D63A80",
+      "accent2": "#F7A9C8"
+    }
+  },
+  "course": {
+    "title": "الإنجليزي أسهل مما تتخيل",
+    "desc": "فيديوهات شرح كاملة أقدر أتابعها وقت ما أحب، من أي موبايل، وأكمل من المكان اللي وقفت فيه.",
+    "teacherName": "يوسف عطيه",
+    "teacherRole": "مدرّس لغة إنجليزية",
+    "teacherPhoto": "https://moqdp63vy6pwelq6.public.blob.vercel-storage.com/img-1798476197866-9UTaoWzuwNFmeED3MFixyLn5u9nMi2.jpg",
+    "teacherBio": "مدرّس لغة إنجليزية. بشرح القواعد والقراءة بطريقة مبسّطة، وبحب الطالب يفهم الفكرة مش يحفظها.",
+    "certTitle": "شهادة إتمام",
+    "certNote": "شهادة تحمل اسمك لما تخلص كل الدروس.",
+    "startNote": "دروس قصيرة تقدر تخلصها من موبايلك في أي وقت."
+  },
+  "units": [
+    {
+      "id": "u_c1",
+      "title": "مقدمة الكورس",
+      "desc": "أول خطوة: إزاي تشتغل على المنصة وإيه اللي هنتعلمه.",
+      "color": "pink",
+      "order": 0,
+      "lessons": [
+        {
+          "id": "v1",
+          "title": "فيديو تجريبي للمشغل",
+          "duration": 0.15,
+          "order": 0,
+          "video": "demo.mp4",
+          "text": ""
+        }
+      ]
+    },
+    {
+      "id": "u_c2",
+      "title": "الشرح والمراجعة",
+      "desc": "شرح مبسّط ومراجعة سريعة قبل الامتحان.",
+      "color": "blue",
+      "order": 1,
+      "lessons": [
+        {
+          "id": "vmy7l2rc1",
+          "title": "فيديو جديد",
+          "duration": 32.87,
+          "order": 1,
+          "video": "https://youtu.be/I74U-j26hPI?si=N7UdywmaZYlFhpSw",
+          "text": ""
+        }
+      ]
+    }
+  ]
+}
